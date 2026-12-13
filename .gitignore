@@ -104,3 +104,6 @@ lint/tmp/
 composeApp/build/
 iosApp/iosApp.xcworkspace
 iosApp/Pods/
+
+# Local AI / editor config
+.claude/
